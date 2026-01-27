@@ -1,0 +1,18 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 40px 60px 40px 0;
+    border: 1px solid gray;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 12px;
+}
+.txt-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 700px;
+}
+.logo {
+    width: 450px;
+    padding: 5px;
+}

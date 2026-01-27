@@ -32,16 +32,4 @@ button:hover {
     width: 1200px;
     display: flex;
     margin: 0 auto; 
-    border: 1px solid gray;
-    box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 12px;
-}
-.container {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding: 40px 60px 40px 0;
-}
-.logo {
-    width: 450px;
-    padding: 5px;
 }
