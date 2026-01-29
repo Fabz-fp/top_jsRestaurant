@@ -79,8 +79,8 @@ export const home = () => {
         locationDiv.appendChild(address);
 
         secondary.appendChild(locationDiv);
-    })
+    });
 
     content.appendChild(main);
     content.appendChild(secondary);
-}
+};

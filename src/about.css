@@ -1,0 +1,21 @@
+.about-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin: 25px 0 0 0;
+    padding: 40px 60px;
+    border: 1px solid gray;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 4px 12px;
+}
+.contact-container {
+    flex-direction: row;
+    justify-content: space-around;
+}
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border: 1px solid #ddd;
+    padding: 2rem;
+}
