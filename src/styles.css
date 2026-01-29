@@ -2,9 +2,10 @@
     margin: 0;
     padding: 0;
     font-family: Roboto, sans-serif;
+    --purple: rgb(86, 28, 90);
 }
 header {
-    background-color: blueviolet;
+    background-color: var(--purple);
     display: flex;
     padding: 15px;
     justify-content: center;
@@ -29,7 +30,7 @@ button:hover {
     color: black;
 }
 h1,h2,h3,h4,h5,h6 {
-    color: blueviolet;
+    color: var(--purple);
 }
 #content {
     display: flex;
